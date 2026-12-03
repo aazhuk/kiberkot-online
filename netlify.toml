@@ -1,0 +1,11 @@
+# Static site: plain HTML/CSS/JS with no framework, package manager or build step.
+[build]
+  publish = "site"
+  command = ""
+
+# The page is named kiberkot-online.html (there is no index.html),
+# so serve it at the site root as well.
+[[redirects]]
+  from = "/"
+  to = "/kiberkot-online.html"
+  status = 200
